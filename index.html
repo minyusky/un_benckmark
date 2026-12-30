@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Benchmark 数据看板</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div>
+        <h1>Sky Benchmark 数据看板</h1>
+        <p class="subtitle">Benchmark 榜单 / 注册表 / 非 Benchmark 社区评测用例</p>
+      </div>
+    </div>
+    <div class="top-meta" id="topMeta"></div>
+  </div>
+  <nav id="nav" class="tabs"></nav>
+</header>
+<main id="main">
+  <section id="tab-overview" class="tab-pane active"></section>
+  <section id="tab-tasks" class="tab-pane"></section>
+  <section id="tab-models" class="tab-pane"></section>
+  <section id="tab-ranking" class="tab-pane"></section>
+  <section id="tab-registry" class="tab-pane"></section>
+  <section id="tab-sources" class="tab-pane"></section>
+</main>
+<footer class="footer">
+  数据快照由 <code>sky_benchmark/scripts/build_web.py</code> 生成 · 仅供内部查阅
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
